@@ -4,7 +4,7 @@
   "author": "LibreShard",
   "description": "Tools, brush size, zoom, undo and save for Photoshop, Affinity Photo, Krita or GIMP",
   "icon": "🎨",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "minAppVersion": "0.5.1",
   "license": "Apache-2.0",
   "url": "https://github.com/libreshard/gallery-shards/tree/main/edicion-imagen",
@@ -13,8 +13,8 @@
   "keys": ["b","e","v","l","i","t","p","m","f","o","shift+e","lbracket","rbracket","ctrl+minus","ctrl+equal","numpadminus","numpadplus","ctrl+z","ctrl+shift+z","ctrl+y","ctrl+s","space","alt","ctrl"],
   "apps": ["photoshop","affinity","krita","gimp"],
   "download": {
-    "url": "https://github.com/libreshard/gallery-shards/releases/download/edicion-imagen-v1.1.1/edicion-imagen-1.1.1.libreshard",
-    "sha256": "33965f4a7ec1dd378ab57b8fafb2533517bcb27ed50f96e2596586842bcea121",
-    "size": 15018
+    "url": "https://github.com/libreshard/gallery-shards/releases/download/edicion-imagen-v1.2.0/edicion-imagen-1.2.0.libreshard",
+    "sha256": "da0138040e544716f43a0f3f6e73b7c1dff916ae9d4b5a2b9320929ef7f9b69a",
+    "size": 15303
   }
 }
