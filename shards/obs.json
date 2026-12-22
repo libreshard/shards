@@ -2,18 +2,18 @@
   "id": "obs",
   "name": "Stream Control",
   "author": "LibreShard",
-  "description": "Record, stream, save replays, mute audio and switch scenes in OBS Studio, with any app in front",
+  "description": "Record, stream, save replays, mute audio and switch scenes in OBS Studio, with any app in front. With the OBS connector, the buttons show what OBS is doing",
   "icon": "🎬",
-  "version": "1.2.0",
-  "minAppVersion": "0.5.1",
+  "version": "2.0.0",
+  "minAppVersion": "0.8.0",
   "license": "Apache-2.0",
   "url": "https://github.com/libreshard/gallery-shards/tree/main/obs",
   "tags": ["streaming"],
   "screenshot": "screenshots/obs.png",
   "keys": ["ctrl+shift+f18","ctrl+shift+f19","ctrl+shift+f20","ctrl+shift+f21","ctrl+shift+f22","shift+alt+f13","shift+alt+f14","shift+alt+f15","shift+alt+f16","shift+alt+f17","shift+alt+f18","ctrl+shift+f7","ctrl+shift+f8","ctrl+shift+f9","ctrl+shift+f10","ctrl+shift+f11","shift+alt+f1","shift+alt+f3","shift+alt+f5","shift+alt+f9","shift+alt+f11","shift+alt+f12"],
   "download": {
-    "url": "https://github.com/libreshard/gallery-shards/releases/download/obs-v1.2.0/obs-1.2.0.libreshard",
-    "sha256": "eb995bb8d39596f4a326490383042d66fc9b4ec3143e0ebda5aa07a1c6fbb56d",
-    "size": 16688
+    "url": "https://github.com/libreshard/gallery-shards/releases/download/obs-v2.0.0/obs-2.0.0.libreshard",
+    "sha256": "7bdd5409c7b87ec4a0dcce08c140b3dff926b6fe395b270aee8a77fb8b8f7a9d",
+    "size": 20346
   }
 }
