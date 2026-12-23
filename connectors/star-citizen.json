@@ -1,0 +1,19 @@
+{
+  "id": "star-citizen",
+  "name": "Star Citizen",
+  "author": "LibreShard",
+  "github": "libreshard",
+  "description": "Unofficial. Your ship's state from Star Citizen's Game Telemetry on your shards, and game actions from their buttons. Data stays on your PC and tablets",
+  "version": "1.1.0",
+  "minAppVersion": "0.8.2",
+  "license": "Apache-2.0 AND LicenseRef-StarCitizen-Developer-Terms",
+  "url": "https://github.com/libreshard/sc-connector",
+  "source": "https://github.com/libreshard/sc-connector/tree/v1.1.0",
+  "tags": ["games"],
+  "connect": ["grpc://127.0.0.1:{port}"],
+  "download": {
+    "url": "https://github.com/libreshard/sc-connector/releases/download/v1.1.0/star-citizen-1.1.0.libreshard",
+    "sha256": "367b817a2b8a01a20020c815b3af6a977261b8c314ae76539fca401c71c7bfec",
+    "size": 52457
+  }
+}
