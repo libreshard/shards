@@ -6,7 +6,7 @@ name: Website
 on:
   push:
     branches: [main]
-    paths: ['shards/**', 'screenshots/**']
+    paths: ['shards/**', 'connectors/**', 'screenshots/**']
   workflow_dispatch:
 
 permissions: {}
