@@ -2,7 +2,7 @@
 
 LibreShard keeps people safe with a closed list of keys per shard, approved on their PC: a shard
 can't reach the internet, read files or run programs. The gallery adds a person who looked at the
-shard before it's offered to everyone.
+shard before it's offered to everyone. Connectors get a closer look: see [Connectors](#connectors).
 
 ## What a review checks
 
@@ -21,6 +21,27 @@ shard before it's offered to everyone.
 - The entry matches the file (the checks do most of this).
 
 Reviews aim to be done **within a week**. A new version gets the same review as the first one.
+
+## Connectors
+
+A connector runs code on the PC, so its review is a code review. LibreShard still limits it: it can
+only reach the addresses in its manifest's `connect`, read the files in its `files`, and run no
+programs; people approve all of that before installing. The review checks what those limits can't:
+
+- **The code is readable**, in a public repository at the version listed, and under 1 MB. No
+  minified or bundled code, no obfuscation.
+- **Every destination has a reason.** An address on the internet needs a clear one, and the review
+  looks at what is sent there: nothing about the PC or the person beyond what the service needs.
+- **Secrets are used only for their service:** a password or a token goes to the program it
+  belongs to, and nowhere else.
+- **It doesn't run code it downloads**, or code it builds from text it receives.
+- **Files are read for what the description says**, and only the parts needed.
+- **It comes from the author's own GitHub account**, the one its entry names. The checks refuse a
+  pull request from anyone else; only a maintainer can change that account.
+- **Every new version is read again**, the changes from the last reviewed version at least.
+
+Connectors in the gallery are free. The rest of this policy (honest names, licenses, removal)
+applies to them too.
 
 ## Paid shards
 
